@@ -1,0 +1,64 @@
+<mxfile host="Electron" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/29.5.2 Chrome/142.0.7444.265 Electron/39.6.1 Safari/537.36" version="29.5.2">
+  <diagram name="Page-1" id="Y2vSY3dLum6amuSRCXym">
+    <mxGraphModel dx="460" dy="1601" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="XeL0AT2mqGrIvd-lfEW1-2" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="MODEM" vertex="1">
+          <mxGeometry height="50" width="100" x="170" y="150" as="geometry" />
+        </mxCell>
+        <mxCell id="XeL0AT2mqGrIvd-lfEW1-4" parent="1" style="ellipse;shape=cloud;whiteSpace=wrap;html=1;" value="INTERNET/ISP" vertex="1">
+          <mxGeometry height="60" width="130" x="150" y="-20" as="geometry" />
+        </mxCell>
+        <mxCell id="XeL0AT2mqGrIvd-lfEW1-5" parent="1" style="shape=cube;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;darkOpacity=0.05;darkOpacity2=0.1;" value="ROUTER" vertex="1">
+          <mxGeometry height="50" width="120" x="155" y="270" as="geometry" />
+        </mxCell>
+        <mxCell id="XeL0AT2mqGrIvd-lfEW1-7" edge="1" parent="1" source="XeL0AT2mqGrIvd-lfEW1-4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.427;entryY=0.087;entryDx=0;entryDy=0;entryPerimeter=0;" target="XeL0AT2mqGrIvd-lfEW1-2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="XeL0AT2mqGrIvd-lfEW1-9" edge="1" parent="1" source="XeL0AT2mqGrIvd-lfEW1-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.506;entryY=0.087;entryDx=0;entryDy=0;entryPerimeter=0;" target="XeL0AT2mqGrIvd-lfEW1-5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="XeL0AT2mqGrIvd-lfEW1-10" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="CABLE" vertex="1">
+          <mxGeometry height="30" width="60" x="230" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="XeL0AT2mqGrIvd-lfEW1-11" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="ETHERNET CABLE" vertex="1">
+          <mxGeometry height="30" width="60" x="240" y="210" as="geometry" />
+        </mxCell>
+        <mxCell id="XeL0AT2mqGrIvd-lfEW1-13" parent="1" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;" value="PHONE" vertex="1">
+          <mxGeometry height="50" width="70" x="280" y="400" as="geometry" />
+        </mxCell>
+        <mxCell id="XeL0AT2mqGrIvd-lfEW1-15" parent="1" style="whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="30" width="60" x="398" y="390" as="geometry" />
+        </mxCell>
+        <mxCell id="XeL0AT2mqGrIvd-lfEW1-16" parent="1" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;" value="LAPTOP" vertex="1">
+          <mxGeometry height="30" width="80" x="379" y="420" as="geometry" />
+        </mxCell>
+        <mxCell id="XeL0AT2mqGrIvd-lfEW1-17" edge="1" parent="1" source="XeL0AT2mqGrIvd-lfEW1-5" style="endArrow=none;dashed=1;html=1;rounded=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;exitX=1;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;" target="XeL0AT2mqGrIvd-lfEW1-15" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="220" y="290" as="sourcePoint" />
+            <mxPoint x="270" y="240" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="XeL0AT2mqGrIvd-lfEW1-18" edge="1" parent="1" source="XeL0AT2mqGrIvd-lfEW1-5" style="endArrow=none;dashed=1;html=1;rounded=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;exitX=0.747;exitY=1.033;exitDx=0;exitDy=0;exitPerimeter=0;" target="XeL0AT2mqGrIvd-lfEW1-13" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="220" y="290" as="sourcePoint" />
+            <mxPoint x="270" y="240" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="XeL0AT2mqGrIvd-lfEW1-19" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="(Radio waves)" vertex="1">
+          <mxGeometry height="30" width="60" x="350" y="310" as="geometry" />
+        </mxCell>
+        <mxCell id="XeL0AT2mqGrIvd-lfEW1-20" edge="1" parent="1" source="XeL0AT2mqGrIvd-lfEW1-5" style="endArrow=none;dashed=1;html=1;rounded=0;exitX=0.419;exitY=1.047;exitDx=0;exitDy=0;exitPerimeter=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="200" y="330" as="sourcePoint" />
+            <mxPoint x="170" y="400" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="XeL0AT2mqGrIvd-lfEW1-23" parent="1" style="whiteSpace=wrap;html=1;aspect=fixed;" value="TV" vertex="1">
+          <mxGeometry height="40" width="40" x="140" y="400" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
